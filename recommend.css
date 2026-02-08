@@ -1,0 +1,165 @@
+*{
+    margin: 0;
+    background-color:#f0e89c;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    position: relative;
+    padding: 15px 20px;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.logo{
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    
+}
+
+.menu{
+    font-size: 20px;
+    position: relative;
+  
+    
+}
+
+.menu-icon{
+    position: absolute;
+    left:20px;
+    top:15px;
+    font-size: 30px;
+    cursor: pointer;
+    user-select:none;
+
+
+}
+
+.nav-links{
+    position: absolute;
+    top: 70px;
+    left:0;
+    background-color: rgb(182, 157, 98);
+
+    width: 220px;
+    list-style:none;
+    padding: 10px;
+    display: none;
+    z-index: 1000;
+}
+
+.nav-links li {
+    margin:  15px 0;
+}
+
+.nav-links li a{
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+.nav-links.show{
+    display:block;
+}
+
+
+main h2 {
+    margin: 30px 0 20px;
+    font-size: 32px;
+}
+
+
+.center-frame {
+    width: 60%;
+    margin: 20px auto 40px;
+    padding: 25px 30px;
+    border-radius: 12px;
+    background-color: #e2c478;
+    text-align: center;
+}
+
+#genre {
+    width: 50%;
+    padding: 10px;
+    margin: 15px 0;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#recommendBtn {
+    padding: 10px 28px;
+    margin-left: 10px;
+    background-color: #dbc87c;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+#recommendBtn:hover {
+    background-color: #998641;
+}
+
+#recommendation {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: 600;
+    color: #2a2416;
+}
+
+
+.recommed-book {
+    width: 80%;
+    margin: 40px auto;
+}
+
+
+.recommed-book h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #413629;
+}
+
+
+.recommed-book img {
+    margin-right: 180px;
+    width: 35%;
+    margin-bottom: 40px;
+    object-fit: cover;
+}
+
+@media (max-width: 600px) {
+
+  .center-frame {
+    width: 95%;
+  }
+
+  #genre {
+    width: 90%;
+  }
+
+  #recommendBtn {
+    width: 90%;
+    margin-top: 10px;
+  }
+
+  .recommed-book img {
+    width: 100%;
+    margin-right: 0;
+  }
+}
+
+footer{
+    margin-top: 50px;
+    margin-left: 60px;
+    padding: 20px;
+}

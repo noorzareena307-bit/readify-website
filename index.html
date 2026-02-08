@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Readify-Home</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#e3a198">
+   <link rel="icon" href="favicon.ico" type="image/x-icon">
+
+</head>
+<body>
+    <header>
+        
+        <nav class="navbar">
+        
+            <h1 class="logo">Readify</h1><br>
+      
+
+            <ul class ="nav-links" id="navLinks">
+           
+            <li ><a href="index.html">Home </a> </li>
+            <li> <a href="explorer.html">Book Explorer </a> </li>
+            <li><a href="tracker.html">Progress </a> </li>
+            <li><a href="recommend.html">Book recommend </a></li>
+            <li><a href="flow.html">Reading Flow  </a></li>
+            <li><a href="feedback.html">Feedback </a></li>
+            </ul>
+
+
+            <div class="menu-icon" onclick="ToggleMenu()">☰
+                <h2 class="menu">Menu</h2>
+            </div>
+
+        
+            
+        </nav>
+    </header>
+    <hr>
+    <main>
+        <section class = "hero">
+            <div class ="hero-text">
+                <center>
+                <h2>Welcome to Readify</h2>
+
+                <h3 id="qoute-Text">
+                    "To learn to read is to light a fire; every syllable spelled out is a spark."
+                 </h3>
+                  <p id="author"> -Victor Hugo </p>
+                  
+                </center>
+            </div>
+            <center>
+            <div calss = "hero-image">
+                <img src="Assert/HOMEBOOK.jpg" width="950px" alt="Books Image">
+            </div>
+            </center>
+        </section>
+
+
+        <center>
+        <section class="Author-day">
+            <h2> Author of the Day</h2>
+            <p id="dailyauthor">  </p>
+            <div class="Author-image-row">
+                <img src="Assert/Author1.webp"  width ="400px" alt="left image"  class ="side-pic">
+                <img src="Assert/author 2.jfif" width="400px" alt="right image" class="side-pic">
+            </div>
+        </section>
+        </center>
+
+    <section class="newsletter">
+        <h3>Join Our Newsletter</h3>
+
+            
+       <p> Email 
+        <input type="email" id="emailInput" placeholder="Enter your email">
+       </p>
+        <button id ="subscribeButton">Suscribe</button>
+        <p id="message"></p>
+        
+    </section>
+    </main>
+    <hr>
+
+        <footer>
+            <p>© 2026 Readify. All rights reserved.</p>
+             <ul class ="footernav-links" id="footernavLinks">
+            <li ><a href="index.html">Home </a> </li>
+            <li> <a href="explorer.html">Book Explorer </a> </li>
+            <li><a href="tracker.html">Progress </a> </li>
+            <li><a href="recommend.html">Book recommend </a></li>
+            <li><a href="flow.html">Reading Flow  </a></li>
+            <li><a href="feedback.html">Feedback </a></li>
+            </ul>
+
+        </footer>
+        
+    
+    <script src="index.js"></script>
+    
+</body>
+</html>

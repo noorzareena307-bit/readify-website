@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    background-color:#f8ebe3;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header{
+    position: relative;
+    padding: 15px 20px;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.logo{
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    
+}
+
+.menu{
+    font-size: 20px;
+    position: relative;
+  
+    
+}
+
+.menu-icon{
+    position: absolute;
+    left:20px;
+    top:15px;
+    font-size: 30px;
+    cursor: pointer;
+    user-select:none;
+
+
+}
+
+.nav-links{
+    position: absolute;
+    top: 70px;
+    left:0;
+    background-color: rgb(227, 161, 152);
+
+    width: 220px;
+    list-style:none;
+    padding: 10px;
+    display: none;
+    z-index: 1000;
+}
+
+.nav-links li {
+    margin:  15px 0;
+}
+
+.nav-links li a{
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+.nav-links.show{
+    display:block;
+}
+
+
+.hero{
+    text-align: center;
+    margin-top: 50px;
+}
+
+.hero-text h2{
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+#qoute-Text{
+    font-style: italic;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    position: relative;
+}
+
+#author{
+    margin-top: 6px;
+    font-weight: bold;
+}
+
+.hero img{
+    margin-top: 35px;
+    max-width: 100%;
+    border-radius: 15px;
+}
+
+.Author-day{
+    margin: 60px 0;
+}
+
+.Author-image-row{
+    display: flex;
+    justify-content: center;
+    gap:20px;
+    margin-top: 20px;
+}
+
+.newsletter h3{
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.newsletter input{
+    width: 50%;
+    padding: 8px;
+    margin-top: 6px;
+}
+
+.newsletter button{
+    width: 300px;
+    margin-top: 20px;
+    margin-left: 150px;
+
+}
+@media (max-width: 600px) {
+
+  .hero-text h2 {
+    font-size: 24px;
+  }
+
+  #qoute-Text {
+    font-size: 16px;
+  }
+
+  .hero img {
+    width: 95%;
+  }
+
+  .Author-image-row {
+    flex-direction: column;
+  }
+
+  .side-pic {
+    width: 90%;
+  }
+
+  .newsletter input {
+    width: 90%;
+  }
+
+  .newsletter button {
+    width: 90%;
+    margin-left: 0;
+  }
+
+  footer {
+    margin-left: 0;
+    text-align: center;
+  }
+}
+
+
+footer{
+    margin-top: 50px;
+    margin-left: 60px;
+    padding: 20px;
+}
+

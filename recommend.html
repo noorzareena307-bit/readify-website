@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Readify-Recommend</title>
+    <link rel="stylesheet" href="recommend.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#e3a198">
+   <link rel="icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body>
+    <header>
+         <nav class="navbar">
+           
+            <h1 class="logo">Readify</h1>
+           
+
+             <ul class ="nav-links">
+           
+            <li><a href="index.html">Home </a> </li>
+            <li><a href="explorer.html">Book Explorer </a> </li>
+            <li><a href="tracker.html">Progress </a> </li>
+            <li><a href="recommend.html">Book recommend </a></li>
+            <li><a href="flow.html">Reading Flow  </a></li>
+            <li><a href="feedback.html">Feedback </a></li>
+            </ul>
+            
+         </nav>   
+    </header>
+    <hr>
+    <main>  
+        <center>
+        <h2>Discover Your Next Favorite Book</h2>
+        <div class="center-frame">
+        <p>Drop Down and Pick
+        <select id="genre"> 
+            <option value="fiction">Fiction</option></td>
+             <option value="fantasy">Fantasy</option></td>
+             <option value="sci-fi">Sci-Fi</option></td>
+        </select>
+        </p>
+         <button id ="recommendBtn">Recommend Book</button>  
+        <p id="recommendation"></p>
+        </div>
+        </center>
+
+        <div class="recommed-book">
+            <h2>Fiction</h2>
+            <img src="Assert/fiction PI.jfif" alt="Fiction1">
+            <img src="Assert/Fiction Kill.jpg" alt="Fiction2">
+            <h2>Fantasy</h2>
+            <img src="Assert/fantasy-thrones.jpg" alt="Fantasy1">
+            <img src="Assert/harrypotterfatasy.jpg" alt="Fantasy2">
+            <h2>Schi-fi</h2>
+            <img src ="Assert/Schi-fi maze.jpg"  alt="sci-fi1">
+            <img src="Assert/HungerGame Sci-Fi.jfif" alt="Sci-fi2">
+        </div>
+
+
+        </div>
+
+    </main>
+     <hr>
+   <footer>
+            <p>© 2026 Readify. All rights reserved.</p>
+             <ul class ="footernav-links" id="footernavLinks">
+            <li ><a href="index.html">Home </a> </li>
+            <li> <a href="explorer.html">Book Explorer </a> </li>
+            <li><a href="tracker.html">Progress </a> </li>
+            <li><a href="recommend.html">Book recommend </a></li>
+            <li><a href="flow.html">Reading Flow  </a></li>
+            <li><a href="feedback.html">Feedback </a></li>
+            </ul>
+            <div class="menu-icon" onclick="ToggleMenu()">☰
+                <h3 class="menu">Menu</h3>
+            </div>
+
+
+        </footer>
+    
+  
+    <script src="recommend.js"></script>   
+
+    
+</body>
+</html>

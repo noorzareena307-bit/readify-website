@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    background-color:#e1cdee;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+header{
+    position: relative;
+    padding: 15px 20px;
+}
+
+.navbar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+.logo{
+    text-align: center;
+    font-size: 50px;
+    font-weight: bold;
+    
+}
+
+.menu{
+    font-size: 20px;
+    position: relative;
+  
+    
+}
+
+.menu-icon{
+    position: absolute;
+    left:20px;
+    top:15px;
+    font-size: 30px;
+    cursor: pointer;
+    user-select:none;
+
+
+}
+
+.nav-links{
+    position: absolute;
+    top: 70px;
+    left:0;
+    background-color: rgb(165, 98, 182);
+
+    width: 220px;
+    list-style:none;
+    padding: 10px;
+    display: none;
+    z-index: 1000;
+}
+
+.nav-links li {
+    margin:  15px 0;
+}
+
+.nav-links li a{
+    text-decoration: none;
+    color: black;
+    font-weight: 500;
+}
+
+.nav-links.show{
+    display:block;
+}
+
+main {
+    text-align: center;
+    margin: 40px 20px;
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+h3 {
+    font-size: 24px;
+    margin-bottom: 25px;
+    font-weight: 600;
+}
+
+
+.sound-buttons-container {
+    background-color: #b99dcf;
+    border-radius: 12px;
+    padding: 25px 20px;
+    display: inline-block;
+    margin-bottom: 40px;
+}
+
+
+.sound-buttons-container button {
+    background-color: #756090;
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    margin: 0 12px 15px 12px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.sound-buttons-container button:hover {
+    background-color: #695a8d;
+}
+
+
+main p {
+    max-width: 600px;
+    margin: 0 auto 30px;
+    font-size: 18px;
+    color: #444;
+    line-height: 1.5;
+}
+
+
+#cozyreading img {
+    max-width: 550px;
+    width: 90%;
+    border-radius: 15px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+@media (max-width: 600px) {
+
+  h2 {
+    font-size: 28px;
+  }
+
+  h3 {
+    font-size: 20px;
+  }
+
+  main p {
+    font-size: 16px;
+  }
+}
+
+footer{
+    margin-top: 50px;
+    margin-left: 60px;
+    padding: 20px;
+}

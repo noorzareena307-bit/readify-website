@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Readify-Explorer</title>
+     <link rel="stylesheet" href="expolrer.css">
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#e3a198">
+   <link rel="icon" href="favicon.ico" type="image/x-icon">
+ 
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+           
+            <h1 class="logo">Readify</h1>
+
+             <ul class ="nav-links">
+           
+            <li><a href="index.html">Home </a> </li>
+            <li><a href="explorer.html">Book Explorer </a> </li>
+            <li><a href="tracker.html">Progress </a> </li>
+            <li><a href="recommend.html">Book recommend </a></li>
+            <li><a href="flow.html">Reading Flow  </a></li>
+            <li><a href="feedback.html">Feedback </a></li>
+            </ul>
+            <div class="menu-icon" onclick="ToggleMenu()">☰
+                <h2 class="menu">Menu</h2>
+            </div>
+
+        </nav>
+    </header>
+    <main>
+        <center>
+        <div class="Search-Box">
+        <h2>Book Explorer</h2>
+        <input type="text" id="SearchBook" placeholder="search by title or author">
+         <button id ="submitButton">Submit</button>
+        <div class="book-list" id="bookList"></div>
+        </div>
+        </center>
+
+         <div class ="Book-imges1">
+                <img src="Assert/exploere 1984.jpg" alt="1984book">
+                <h3>1984 -George Orwell</h3>
+                <img src="Assert/exploere mice.jpg" alt="miceman">
+                <h3>Of Mice and Men -John Steinbeck</h3>
+                <img src="Assert/exploerer wind.jpg" atl="Nameofwind">
+                <h3>The Name of the Wind -Patrick Rothfuss</h3>
+                <img src="Assert/explorer lord.jpg" atl="LordofRings">
+                <h3>The Lord of the Rings -J.R.R Tolkien</h3>
+            </div>
+            <div class="Book-imges2">
+                <img src="Assert/explorer narnia.jpg" alt="Narnia">
+                <h3>The Chronicles of Narnia -C.S Lewis</h3>
+                <img src="Assert/exploere eragon.jfif" alt="Eragon">
+                <h3>Eragon -Christopher Paolini</h3>
+                <img src="Assert/explorer martin.jfif" atl="Martin">
+                <h3>The Martian -Andy Weir</h3>
+                <img src="Assert/little woman.jfif" atl="LittleWoman">
+                <h3>Little Woman -Lousia May Alcott</h3>
+            </div>
+    </main>
+    <hr>
+    <footer>
+            <p>© 2026 Readify. All rights reserved.</p>
+             <ul class ="footernav-links" id="footernavLinks">
+            <li ><a href="index.html">Home </a> </li>
+            <li> <a href="explorer.html">Book Explorer </a> </li>
+            <li><a href="tracker.html">Progress </a> </li>
+            <li><a href="recommend.html">Book recommend </a></li>
+            <li><a href="flow.html">Reading Flow  </a></li>
+            <li><a href="feedback.html">Feedback </a></li>
+            </ul>
+
+        </footer>
+
+    <script src="explorer.js"></script>
+    
+
+    
+</body>
+</html>

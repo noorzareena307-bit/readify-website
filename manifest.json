@@ -1,0 +1,23 @@
+{
+  "name": "Readify - Reading Platform",
+  "short_name": "Readify",
+  "description": "A reading platform to explore different genre books, track progress, and enjoy cozy reading.",
+  "start_url": "1-index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f8ebe3",
+  "theme_color": "#e3a198",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
